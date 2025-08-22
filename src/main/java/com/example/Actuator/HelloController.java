@@ -1,0 +1,19 @@
+package com.example.Actuator;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class HelloController {
+
+	@GetMapping("/ping")
+	public String ping() {
+		return "pong";
+	}
+
+	@GetMapping("/info")
+	public String info() {
+		return "Hello, Spring Boot with Actuator!";
+	}
+}
+
